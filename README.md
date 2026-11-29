@@ -60,6 +60,8 @@ class Bekzat:
 
 <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,postman,vscode&theme=dark" />
 
+<img src="https://img.shields.io/badge/Swagger-0D1117?style=for-the-badge&logo=swagger&logoColor=85EA2D" />
+
 **Testing**
 
 <img src="https://img.shields.io/badge/Pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=38BDF8" />
